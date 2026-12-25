@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "meow (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "meow (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
